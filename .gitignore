@@ -39,3 +39,14 @@
 
 # debug information files
 *.dwo
+
+# Build output
+bin/
+obj/
+
+# Subprojects (cloned by make deps)
+42_irc/
+42_Inception/
+
+# Agent
+.claude

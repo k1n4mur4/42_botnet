@@ -1,0 +1,9 @@
+#ifndef CONFIG_H
+#define CONFIG_H
+
+#define GIT_COMMIT    "@GIT_COMMIT@"
+#define COMPILER      "@COMPILER@"
+#define COMPILER_VER  "@COMPILER_VERSION@"
+#define CONFIGURE_CMD "@CONFIGURE_COMMAND@"
+
+#endif
